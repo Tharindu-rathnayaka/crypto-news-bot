@@ -1,8 +1,6 @@
 {
   "before": {
-    "EUR|German Prelim CPI m/m|2026-11-30T02:29:00-05:00": "2026-11-30T02:29:00-05:00",
-    "USD|ISM Manufacturing PMI|2026-12-01T10:00:00-05:00": "2026-12-01T10:00:00-05:00",
-    "USD|JOLTS Job Openings|2026-12-01T10:00:00-05:00": "2026-12-01T10:00:00-05:00"
+    "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07T08:30:00-05:00": "2026-12-07T08:30:00-05:00"
   },
   "after": {}
 }

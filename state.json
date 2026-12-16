@@ -1,6 +1,9 @@
 {
   "before": {
-    "EUR|ECB President-Designate Hernandez de Cos Speaks|2026-12-07T08:30:00-05:00": "2026-12-07T08:30:00-05:00"
+    "EUR|French Flash Manufacturing PMI|2026-12-16T03:15:00-05:00": "2026-12-16T03:15:00-05:00",
+    "EUR|French Flash Services PMI|2026-12-16T03:15:00-05:00": "2026-12-16T03:15:00-05:00",
+    "EUR|German Flash Manufacturing PMI|2026-12-16T03:30:00-05:00": "2026-12-16T03:30:00-05:00",
+    "EUR|German Flash Services PMI|2026-12-16T03:30:00-05:00": "2026-12-16T03:30:00-05:00"
   },
   "after": {}
 }

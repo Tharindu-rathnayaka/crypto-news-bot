@@ -1,13 +1,10 @@
 {
   "before": {
-    "EUR|French Flash Manufacturing PMI|2026-12-16T03:15:00-05:00": "2026-12-16T03:15:00-05:00",
-    "EUR|French Flash Services PMI|2026-12-16T03:15:00-05:00": "2026-12-16T03:15:00-05:00",
-    "EUR|German Flash Manufacturing PMI|2026-12-16T03:30:00-05:00": "2026-12-16T03:30:00-05:00",
-    "EUR|German Flash Services PMI|2026-12-16T03:30:00-05:00": "2026-12-16T03:30:00-05:00",
     "EUR|Main Refinancing Rate|2026-12-17T08:15:00-05:00": "2026-12-17T08:15:00-05:00",
     "EUR|Monetary Policy Statement|2026-12-17T08:15:00-05:00": "2026-12-17T08:15:00-05:00",
     "USD|Philly Fed Manufacturing Index|2026-12-17T08:30:00-05:00": "2026-12-17T08:30:00-05:00",
-    "EUR|ECB Press Conference|2026-12-17T08:45:00-05:00": "2026-12-17T08:45:00-05:00"
+    "EUR|ECB Press Conference|2026-12-17T08:45:00-05:00": "2026-12-17T08:45:00-05:00",
+    "EUR|EU Economic Summit|2026-12-18T06:15:00-05:00": "2026-12-18T06:15:00-05:00"
   },
   "after": {}
 }
